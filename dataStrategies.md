@@ -23,7 +23,7 @@ The provider will not check all directories for the target. So if you manually c
 `</add>`
 
 # generations
-The generations strategy will keep daily backups for the last week, the monday-backup for the last month and the first monday-backup of each month before the last month.
+The generations strategy will keep daily backups for the last week in a day based directory structure. "2017-10-23", "2017-10-24", etc., the monday-backup for the last month and the first monday-backup of each month before the last month.
 
 ## Example 3: Backups via generations
 `<add provider="directory" name="external" target="tbd.">`  
