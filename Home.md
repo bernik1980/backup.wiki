@@ -1,6 +1,6 @@
 # backup
 
-To get backup up and running, you need to modify the backup.exe.config, which is the configuration file of the application.
+To get backup up and running, you need to modify the **backup.exe.config**, which is the configuration file of the application.
 
 ## dataSources
 The dataSources section of the configuration states the sources to backup.
