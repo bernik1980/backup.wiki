@@ -1,4 +1,3 @@
-# dataSources
 Each dataSource section needs to specify:
 - provider
 - name
