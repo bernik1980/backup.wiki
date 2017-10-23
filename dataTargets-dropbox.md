@@ -3,16 +3,16 @@ The dropbox target saves files to a dropbox account.
 To get this up and running, you need to [create an app in the developer portal](https://www.dropbox.com/developers/apps/create).
 
 # Create an app
-1. Choose an API
+1. Choose an API  
 --> Dropbox API
 
-2. Choose the type of access you need
+2. Choose the type of access you need  
 --> App folder
 
-3. Name your app
+3. Name your app  
 --> Anything you like. The backups will be stored in "Apps/[Name of your app]". The name of the folder can be changed later and does not need to match the name of the app.
 
-4. Choose the Dropbox account that will own your app
+4. Choose the Dropbox account that will own your app  
 --> If you have multiple account for your current user, choose the appropriate one.
 
 # Create an oauth token
