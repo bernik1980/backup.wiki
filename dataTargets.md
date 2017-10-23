@@ -1,4 +1,3 @@
-# dataTargets
 Each dataTarget section needs to specify:
 - provider
 - name
