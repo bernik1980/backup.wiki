@@ -1,5 +1,5 @@
 # dataSources
-Each dataSource section needs to specify each of the following:
+Each dataSource section needs to specify:
 - provider
 - name
 - source
