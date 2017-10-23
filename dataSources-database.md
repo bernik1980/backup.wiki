@@ -1,5 +1,3 @@
-# database dataSource
-
 Each database dataSource needs to specify connection information in the configuration "source" attribute. Multiple arguments are seperated by comman.
 
 - Host (most likely localhost)
