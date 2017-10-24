@@ -11,3 +11,8 @@ See [dataSources](dataSources)
 The dataTargets section of the configuration states where to save the created backups and which backup-strategy to apply.
 
 See [dataTargets](dataTargets)
+
+## Windows task scheduler
+To get daily backups started (which you should), you need to configure the windows task scheduler.
+
+See [windows task scheduler](windowsTaskScheduler)
