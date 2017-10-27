@@ -12,6 +12,12 @@ The dataTargets section of the configuration states where to save the created ba
 
 See [dataTargets](dataTargets)
 
+## Logging
+Logs will be written to the windows application-data directory. This can be different for each windows version. For Windows 10 it will be something like:  
+`C:\Users\[logged-on-user-name]\AppData\Roaming\backup\Logs`
+
+If the backup.exe is started from the command line the logs for the current session will be visible in the console too.
+
 ## Windows task scheduler
 To get daily backups started (which you should), you need to configure the windows task scheduler.
 
