@@ -1,4 +1,5 @@
-Each database dataSource needs to specify connection information in the configuration "source" attribute. Multiple arguments are seperated by comman.
+## Source
+Each database dataSource needs to specify connection information in the configuration "source" attribute. Multiple arguments are seperated by comma.
 
 - Host (most likely localhost)
 - User (the user to login)
