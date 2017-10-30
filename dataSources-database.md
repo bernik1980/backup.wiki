@@ -5,6 +5,7 @@ Each database dataSource needs to specify connection information in the configur
 - User (the user to login)
 - Password (the password to login)
 - Port (optional, if not the default port for the database)
+- Timeout (optional, defaults to 120s)
 - Bin (optional, for PostgreSQL and MySQL, since backup is handled via a dump binary)
 - Integrated Security (optional, for MSSQL if integrated security should be used)
 
