@@ -1,12 +1,12 @@
 ## Source
-Each database dataSource needs to specify connection information in the configuration "source" attribute. Multiple arguments are seperated by comma.
+Each database dataSource needs to specify connection information in the configuration "source" attribute. Multiple arguments are seperated by a semicolon.
 
 - Host (most likely localhost)
 - User (the user to login)
 - Password (the password to login)
 - Port (optional, if not the default port for the database)
 - Timeout (optional, timeout for commands, defaults to 120s)
-- Bin (optional, for PostgreSQL and MySQL, since backup is handled via a dump binary)
+- Bin (optional, if backup is handled via a dump binary)
 - Integrated Security (optional, for MSSQL if integrated security should be used)
 
 ## Example 1: Postgres
