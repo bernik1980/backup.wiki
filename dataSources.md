@@ -9,6 +9,7 @@ and optionally
 
 ## provider
 The provider is the name of a supported backup source. Currently, the following providers are supported:
+- [oracle](dataSources-oracle) (Oracle)
 - [mssql](dataSources-database) (Microsoft SQL)
 - [postgresql](dataSources-database) (Postgre SQL)
 - [mysql](dataSources-database) (MySQL)
