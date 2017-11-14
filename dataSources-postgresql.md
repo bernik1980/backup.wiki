@@ -17,7 +17,7 @@ Its recommended to have the following databases in the list of excludes:
 * postgres
 
 ## Example:
-`<add provider="mssql" name="sqlexpress" source="Host=localhost;User=test;password=test" exclude="tempdb,master,model,msdb" />`
+`<add provider="postgresql" name="postgre" source="Bin=C:\Program Files\PostgreSQL\9.5\bin;Host=localhost;User=test;password=test" exclude="postgres" />`
 
 ## Restore
 You can use pgAdmin to restore a backup.
