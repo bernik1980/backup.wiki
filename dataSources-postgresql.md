@@ -7,7 +7,7 @@ This will be done for each database, retrieved by querying _pg_database_. (Filte
 
 ## Configuration
 There source attribute for this provider needs to have the following arguments:
-* Bin: The full path to the directory of the PostGre binaries
+* Bin: The directory to the oracle database binaries. Not needed if the bin directory is in your PATH
 * Host: The name/ip of the server (most likely _localhost_)
 * User: The name of the user to login with
 * Password: The password of the user to login with. This can be empty, if login with windows is enabled.
