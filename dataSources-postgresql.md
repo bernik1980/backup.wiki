@@ -1,4 +1,4 @@
-The postgre source provider backups one to many databases of a PostGre-SQL database.
+The postgre source provider backups one to many databases of a PostGre-SQL server.
 
 ## How it works
 The postgre provider uses the dump binary _pg_dump.exe_ to create a full _tar_ backup of one database.
