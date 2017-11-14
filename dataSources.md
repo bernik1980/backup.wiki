@@ -11,7 +11,7 @@ and optionally
 The provider is the name of a supported backup source. Currently, the following providers are supported:
 - [oracle](dataSources-oracle) (Oracle)
 - [mssql](dataSources-mssql) (Microsoft SQL)
-- [postgresql](dataSources-database) (Postgre SQL)
+- [postgresql](dataSources-postgresql) (Postgre SQL)
 - [mysql](dataSources-database) (MySQL)
 - [sqlite](dataSources-sqlite) (SQLite)
 - [file/directory](dataSources-file)
