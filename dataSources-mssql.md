@@ -11,6 +11,8 @@ There source attribute for this provider needs to have the following arguments:
 * User: The name of the user to login with
 * Password: The password of the user to login with. This can be empty, if login with windows is enabled.
 * Integrated Security (optional, if integrated security should be used. No need for User and Password in this case.)
+* Port (optional, if not the default port 1433)
+* Timeout (optional, timeout for commands, defaults to 120s)
 
 Its recommended to have the following databases in the list of excludes:
 * tempdb
