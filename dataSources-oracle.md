@@ -14,7 +14,7 @@ My thanks to
 
 ## Configuration
 There source attribute for this provider needs to have the following arguments:
-* Bin: The directory to the oracle database binaries
+* Bin: The directory to the oracle database binaries. Not needed if the bin directory is in your PATH
 * Host: The name of the database to backup
 * User: The name of the user to login with
 * Password: The password of the user to login with. This can be empty, if login with windows is enabled.
