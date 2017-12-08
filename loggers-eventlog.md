@@ -5,7 +5,7 @@ You can specifiy the "source" displayed in the event log via the settings proper
 If none is specified, the name of the application will be used.
 
 ## How it works
-To successfully write to the event log, the application needs to be started with Administrator permission.
+To successfully write to the event log, the application needs to be started with administrator permission.
 
 It is not recommended to write verbose output to the event log.
 
