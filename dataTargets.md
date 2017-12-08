@@ -8,6 +8,7 @@ Each dataTarget section needs to specify:
 The provider is the name of a supported backup target. Currently, the following providers are supported:
 - [directory](dataTargets-directory)
 - [dropbox](dataTargets-dropbox)
+- [ftp](dataTargets-ftp)
 
 ## name
 The name of the target is of your choice. It will be visible in the logs.
@@ -15,7 +16,7 @@ The name of the target is of your choice. It will be visible in the logs.
 You should specify a unique name for every target.
 
 ## target
-The target depends on the provider. For a [directory](dataTargets-directory), this is the full path to the directory, for [dropbox](dataTargets-dropbox), this is the oauth token of the related account.
+The target depends on the provider. See theire documentation.
 
 ## strategy
 See [dataStrategies](dataStrategies)
